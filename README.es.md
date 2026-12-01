@@ -8,7 +8,7 @@ Adaptado de *The Social Autopilot* (Zubair Trabzada, AI Workshop). Los originale
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-ms-v7/guia/es/**
 
 ---
 
@@ -182,14 +182,14 @@ gh run list --repo linnoff88-dev/ms-v7 --limit 3                       # consult
 
 > Los commits que modifican `.github/workflows/` deben enviarse por SSH (`git@github.com:linnoff88-dev/ms-v7.git`): el token HTTPS de la cuenta `linnoff88-dev` no tiene el alcance `workflow`. El remote de este repo ya es SSH.
 
-URL resultante: `https://linnoff88-dev.github.io/arckhe-/guia/es/`. Verifica con `curl -sI <url> | head -1` (debe responder 200).
+URL resultante: `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/es/`. Verifica con `curl -sI <url> | head -1` (debe responder 200).
 
 > Antes de hacerlo público: `brands/` contiene tu voz de marca e historias personales, y `posts/` contiene el historial. Si no quieres que eso sea público, mueve la guía a una rama `gh-pages` que solo incluya `guia/`, o mantén el repo privado y aloja la guía en otro lugar.
 
 **Paso 3 — agregar al portal:**
 
 ```
-/atualiza-portal https://linnoff88-dev.github.io/arckhe-/guia/es/
+/atualiza-portal https://linnoff88-dev.github.io/arckhe-ms-v7/guia/es/
 ```
 
 La skill crea la tarjeta en las 3 superficies ARCKHÉ (portal `ARCKHÉ AI`, ARCKHÉbuscas y catálogo PRO), crea el commit y hace push en los 3 repos. El deploy en Vercel es automático mediante el webhook; no hace falta (ni se debe) consultar el dashboard.
@@ -216,7 +216,7 @@ arckhe-ms-v7/
 │   └── semanas/<AAAA-WW>.md          plan + retro de cada semana
 ├── .claude/skills/
 │   ├── ms-config/   ms-post/   ms-semana/   ms-reaproveita/
-├── guia/                      landing + guía (GitHub Pages) → https://linnoff88-dev.github.io/arckhe-/guia/
+├── guia/                      landing + guía (GitHub Pages) → https://linnoff88-dev.github.io/arckhe-ms-v7/guia/
 └── docs/                      originales del pack + PLANO.md
 ```
 

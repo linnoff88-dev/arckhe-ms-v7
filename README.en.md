@@ -8,7 +8,7 @@ Adapted from *The Social Autopilot* (Zubair Trabzada, AI Workshop). The original
 
 ## 📖 User guide
 
-Full guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-ms-v7/guia/en/**
 
 ---
 
@@ -182,14 +182,14 @@ gh run list --repo linnoff88-dev/ms-v7 --limit 3                       # monitor
 
 > Commits that touch `.github/workflows/` must be pushed over SSH (`git@github.com:linnoff88-dev/ms-v7.git`): the `linnoff88-dev` account’s HTTPS token doesn’t have the `workflow` scope. This repo’s remote is already SSH.
 
-Resulting URL: `https://linnoff88-dev.github.io/arckhe-/guia/en/`. Check with `curl -sI <url> | head -1` (should return 200).
+Resulting URL: `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/en/`. Check with `curl -sI <url> | head -1` (should return 200).
 
 > Before making the repo public: `brands/` contains your brand voice and personal stories, and `posts/` contains the history. If you don’t want that public, move the guide to a `gh-pages` branch containing only `guia/`, or keep the repo private and host the guide somewhere else.
 
 **Step 3 — add it to the portal:**
 
 ```
-/atualiza-portal https://linnoff88-dev.github.io/arckhe-/guia/en/
+/atualiza-portal https://linnoff88-dev.github.io/arckhe-ms-v7/guia/en/
 ```
 
 The skill creates the card on all 3 ARCKHÉ surfaces (portal `ARCKHÉ AI`, ARCKHÉbuscas, and the PRO catalog), commits, and pushes to all 3 repos. Vercel deploys automatically via the webhook; there’s no need (and you shouldn’t) check the dashboard.
@@ -216,7 +216,7 @@ arckhe-ms-v7/
 │   └── semanas/<AAAA-WW>.md          plan + recap for each week
 ├── .claude/skills/
 │   ├── ms-config/   ms-post/   ms-semana/   ms-reaproveita/
-├── guia/                      landing page + guide (GitHub Pages) → https://linnoff88-dev.github.io/arckhe-/guia/
+├── guia/                      landing page + guide (GitHub Pages) → https://linnoff88-dev.github.io/arckhe-ms-v7/guia/
 └── docs/                      original prompt pack + PLANO.md
 ```
 
