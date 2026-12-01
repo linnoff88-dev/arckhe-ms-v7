@@ -1,8 +1,8 @@
 ï»¿# ms-v7 ê¢â¬â Social Autopilot
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -180,8 +180,8 @@ Gera `guia/index.html` (self-contained, padrêÂ£o ARCKHÉ dark êÂ¢mbar)
 
 ```bash
 gh repo edit linnoff88-dev/ms-v7 --visibility public --accept-visibility-change-consequences   # Pages exige repo pêÂºblico no plano free
-gh api -X POST repos/linnoff88-dev/ms-v7/pages -f build_type=workflow \
-  || gh api -X PUT repos/linnoff88-dev/ms-v7/pages -f build_type=workflow
+gh api -X POST repos/linnoff88-dev/arckhe-ms-v7/pages -f build_type=workflow \
+  || gh api -X PUT repos/linnoff88-dev/arckhe-ms-v7/pages -f build_type=workflow
 git add guia && git commit -m "docs: guia landing" && git push   # o push dispara o deploy
 gh run list --repo linnoff88-dev/ms-v7 --limit 3                       # acompanhar
 ```
@@ -205,7 +205,7 @@ A skill cria o card nas 3 superfêÂ­cies ARCKHÉ (portal `ARCKHÉ AI`, ARCKH
 ## 8. Mapa do repo
 
 ```
-ms-v7/
+arckhe-ms-v7/
 ê¢âÅê¢ââ¬ê¢ââ¬ CLAUDE.md                  regras fixas + comandos (o Claude Code lêÂª sozinho)
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md                  este arquivo
 ê¢âÅê¢ââ¬ê¢ââ¬ VERSION                    1.0.0
@@ -222,7 +222,7 @@ ms-v7/
 ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ semanas/<AAAA-WW>.md          plano + retro de cada semana
 ê¢âÅê¢ââ¬ê¢ââ¬ .claude/skills/
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ms-config/   ms-post/   ms-semana/   ms-reaproveita/
-ê¢âÅê¢ââ¬ê¢ââ¬ guia/                      landing + guia (GitHub Pages) ê¢â â linnoff88-dev.github.io/arckhe-/guia/
+ê¢âÅê¢ââ¬ê¢ââ¬ guia/                      landing + guia (GitHub Pages) ê¢â â https://linnoff88-dev.github.io/arckhe-/guia/
 ê¢ââê¢ââ¬ê¢ââ¬ docs/                      originais do pack + PLANO.md
 ```
 
@@ -242,6 +242,6 @@ ms-v7/
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

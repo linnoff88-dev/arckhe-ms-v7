@@ -38,7 +38,7 @@
 ## Estrutura de arquivos
 
 ```
-ms-v7/
+arckhe-ms-v7/
 ├── CLAUDE.md                     # contexto do projeto p/ o Claude Code (Task 0)
 ├── README.md                     # como usar em 10 linhas (Task 0)
 ├── VERSION                       # 1.0.0 (Task 6)
@@ -53,7 +53,7 @@ ms-v7/
 │   └── agendar.md                # receita Metricool: payloads validados (Task 3)
 ├── posts/                        # 1 pasta por post: YYYY-MM-DD-slug/ {post.md, *.png, status}
 │   └── semanas/                  # 1 arquivo por semana: YYYY-WW.md (plano + retro) (Task 4)
-└── output/ → ~/projetos/output/ms-v7/   # imagens geradas (regra global de saída)
+└── output/ → ~/projetos/output/arckhe-ms-v7/   # imagens geradas (regra global de saída)
 ```
 
 ---
@@ -115,7 +115,7 @@ ms-v7/
 **Arquivos:** criar `pipeline/visual.md`, `pipeline/agendar.md`.
 
 - [ ] **Passo 1: `pipeline/visual.md`** — receita determinística:
-  - Default **flux2-klein**. Prompt base = "estilo visual" do `brand-voice.md` + formato. Tamanhos: Reel/TikTok capa `1080x1920`; feed/carrossel `1080x1350`. Saída em `~/projetos/output/ms-v7/<data>-<slug>/`.
+  - Default **flux2-klein**. Prompt base = "estilo visual" do `brand-voice.md` + formato. Tamanhos: Reel/TikTok capa `1080x1920`; feed/carrossel `1080x1350`. Saída em `~/projetos/output/arckhe-ms-v7/<data>-<slug>/`.
   - Carrossel: slide 1 = frase-gancho grande (texto vem do post, nêo do gerador de imagem — texto renderizado via HTML→PNG ou sobreposto com Pillow/ImageMagick, porque flux erra tipografia); slides 2..N = 1 ideia por slide; último = CTA.
   - Fallback **Magnific** (ler `~/.claude/runbooks/magnific-modelos.md`): `z-image` 5cr / `flux-2-klein` 10cr para imagem; `kling-25` 140cr para vídeo 5s. Nunca `auto`. `simulate_cost` antes de lote > 10.
   - Vídeo curto sem IA generativa: `pixflow-motion` (foto → movimento) ou `video-explicativo` (HTML→MP4). Música/SFX: ARCKHÉvox/dlp. Voz: ARCKHÉvox TTS `chatterbox`/`rachel`.

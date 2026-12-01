@@ -174,8 +174,8 @@ Genera `guia/index.html` (self-contained, estándar ARCKHÉ dark ámbar) con `gu
 
 ```bash
 gh repo edit linnoff88-dev/ms-v7 --visibility public --accept-visibility-change-consequences   # Pages exige que el repo sea público en el plan free
-gh api -X POST repos/linnoff88-dev/ms-v7/pages -f build_type=workflow \
-  || gh api -X PUT repos/linnoff88-dev/ms-v7/pages -f build_type=workflow
+gh api -X POST repos/linnoff88-dev/arckhe-ms-v7/pages -f build_type=workflow \
+  || gh api -X PUT repos/linnoff88-dev/arckhe-ms-v7/pages -f build_type=workflow
 git add guia && git commit -m "docs: guia landing" && git push   # el push activa el deploy
 gh run list --repo linnoff88-dev/ms-v7 --limit 3                       # consultar el estado
 ```
@@ -199,7 +199,7 @@ La skill crea la tarjeta en las 3 superficies ARCKHÉ (portal `ARCKHÉ AI`, ARCK
 ## 8. Mapa del repo
 
 ```
-ms-v7/
+arckhe-ms-v7/
 ├── CLAUDE.md                  reglas fijas + comandos (Claude Code lo lee automáticamente)
 ├── README.md                  este archivo
 ├── VERSION                    1.0.0
@@ -216,7 +216,7 @@ ms-v7/
 │   └── semanas/<AAAA-WW>.md          plan + retro de cada semana
 ├── .claude/skills/
 │   ├── ms-config/   ms-post/   ms-semana/   ms-reaproveita/
-├── guia/                      landing + guía (GitHub Pages) → linnoff88-dev.github.io/arckhe-/guia/
+├── guia/                      landing + guía (GitHub Pages) → https://linnoff88-dev.github.io/arckhe-/guia/
 └── docs/                      originales del pack + PLANO.md
 ```
 

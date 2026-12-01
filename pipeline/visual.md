@@ -11,7 +11,7 @@ A skill lê `config.yaml` → `provedores.imagem` / `provedores.video` e o bloco
 | X / LinkedIn / Facebook imagem | 1200×1500 ou 1080×1350 | 4:5 |
 | YouTube comunidade | 1080×1080 | 1:1 |
 
-**Saída:** `~/projetos/output/ms-v7/<data>-<slug>/`. A imagem aprovada é copiada para `posts/<data>-<slug>/`.
+**Saída:** `~/projetos/output/arckhe-ms-v7/<data>-<slug>/`. A imagem aprovada é copiada para `posts/<data>-<slug>/`.
 
 **Aprovaçêo:** mostrar o caminho (ou enviar via SendUserFile) e perguntar em texto "Visual ok?" antes de hospedar.
 

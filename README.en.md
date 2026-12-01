@@ -174,8 +174,8 @@ Generates `guia/index.html` (self-contained, ARCKHÉ dark amber style) with `gui
 
 ```bash
 gh repo edit linnoff88-dev/ms-v7 --visibility public --accept-visibility-change-consequences   # Pages requires a public repo on the free plan
-gh api -X POST repos/linnoff88-dev/ms-v7/pages -f build_type=workflow \
-  || gh api -X PUT repos/linnoff88-dev/ms-v7/pages -f build_type=workflow
+gh api -X POST repos/linnoff88-dev/arckhe-ms-v7/pages -f build_type=workflow \
+  || gh api -X PUT repos/linnoff88-dev/arckhe-ms-v7/pages -f build_type=workflow
 git add guia && git commit -m "docs: guia landing" && git push   # the push triggers deployment
 gh run list --repo linnoff88-dev/ms-v7 --limit 3                       # monitor
 ```
@@ -199,7 +199,7 @@ The skill creates the card on all 3 ARCKHÉ surfaces (portal `ARCKHÉ AI`, ARCKH
 ## 8. Repo map
 
 ```
-ms-v7/
+arckhe-ms-v7/
 ├── CLAUDE.md                  fixed rules + commands (Claude Code reads it automatically)
 ├── README.md                  this file
 ├── VERSION                    1.0.0
@@ -216,7 +216,7 @@ ms-v7/
 │   └── semanas/<AAAA-WW>.md          plan + recap for each week
 ├── .claude/skills/
 │   ├── ms-config/   ms-post/   ms-semana/   ms-reaproveita/
-├── guia/                      landing page + guide (GitHub Pages) → linnoff88-dev.github.io/arckhe-/guia/
+├── guia/                      landing page + guide (GitHub Pages) → https://linnoff88-dev.github.io/arckhe-/guia/
 └── docs/                      original prompt pack + PLANO.md
 ```
 
