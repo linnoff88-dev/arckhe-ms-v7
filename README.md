@@ -1,4 +1,4 @@
-[![arckhe-ms-v7 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ms-v7/)
+[![arckhe-ms-v7 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ms-v7/guia/)
 
 # ms-v7 — Social Autopilot
 
@@ -160,7 +160,7 @@ Regras:
 
 ---
 
-## 7. Publicar no portal (https://linnoff88-dev.github.io/arckhe-ms-v7)
+## 7. Publicar no portal (https://linnoff88-dev.github.io/arckhe-ms-v7/guia/)
 
 O portal aponta para uma **página landing + guia** servida pelo GitHub Pages **deste mesmo repo** (nunca um repo separado).
 
@@ -184,7 +184,7 @@ gh run list --repo linnoff88-dev/ms-v7 --limit 3                       # acompan
 
 > Commits que tocam `.github/workflows/` precisam ir por SSH (`git@github.com:linnoff88-dev/ms-v7.git`): o token HTTPS da conta `linnoff88-dev` não tem o escopo `workflow`. O remote deste repo já é SSH.
 
-URL resultante: `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/`. Conferir com `curl -sI <url> | head -1` (tem que responder 200).
+URL resultante: `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/. Conferir com `curl -sI <url> | head -1` (tem que responder 200).
 
 > Antes de tornar público: `brands/` contém sua voz de marca e histórias pessoais, e `posts/` contém o histórico. Se não quiser isso público, mova o guia para um branch `gh-pages` só com `guia/`, ou mantenha o repo privado e hospede o guia em outro lugar.
 
@@ -194,7 +194,7 @@ URL resultante: `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/`. Conferir c
 /atualiza-portal https://linnoff88-dev.github.io/arckhe-ms-v7/guia/
 ```
 
-A skill cria o card nas 3 superfícies ARCKHÉ AI (portal `https://linnoff88-dev.github.io/arckhe-ms-v7`, arckhebuscas e catálogo PRO), commita e faz push nos 3 repos. O deploy no Vercel é automático pelo webhook; não precisa (nem deve) checar o dashboard.
+A skill cria o card nas 3 superfícies ARCKHÉ AI (portal `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/, arckhebuscas e catálogo PRO), commita e faz push nos 3 repos. O deploy no Vercel é automático pelo webhook; não precisa (nem deve) checar o dashboard.
 
 ---
 

@@ -182,7 +182,7 @@ gh run list --repo linnoff88-dev/ms-v7 --limit 3                       # consult
 
 > Los commits que modifican `.github/workflows/` deben enviarse por SSH (`git@github.com:linnoff88-dev/ms-v7.git`): el token HTTPS de la cuenta `linnoff88-dev` no tiene el alcance `workflow`. El remote de este repo ya es SSH.
 
-URL resultante: `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/es/`. Verifica con `curl -sI <url> | head -1` (debe responder 200).
+URL resultante: `https://linnoff88-dev.github.io/arckhe-ms-v7/guia/es/. Verifica con `curl -sI <url> | head -1` (debe responder 200).
 
 > Antes de hacerlo público: `brands/` contiene tu voz de marca e historias personales, y `posts/` contiene el historial. Si no quieres que eso sea público, mueve la guía a una rama `gh-pages` que solo incluya `guia/`, o mantén el repo privado y aloja la guía en otro lugar.
 
